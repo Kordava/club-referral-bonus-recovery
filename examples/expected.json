@@ -1,0 +1,34 @@
+{
+  "member": "m-7",
+  "free_lessons": 1,
+  "used_mark": true,
+  "journal": [
+    {
+      "attempt": 1,
+      "steps": [
+        "grant",
+        "mark_failed",
+        "compensate"
+      ],
+      "balance": 0,
+      "marked": false
+    },
+    {
+      "attempt": 2,
+      "steps": [
+        "grant",
+        "marked"
+      ],
+      "balance": 1,
+      "marked": true
+    },
+    {
+      "attempt": 3,
+      "steps": [
+        "already_used"
+      ],
+      "balance": 1,
+      "marked": true
+    }
+  ]
+}

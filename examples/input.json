@@ -1,0 +1,15 @@
+{
+  "member": "m-7",
+  "invited": true,
+  "attempts": [
+    {
+      "mark_available": false
+    },
+    {
+      "mark_available": true
+    },
+    {
+      "mark_available": true
+    }
+  ]
+}
